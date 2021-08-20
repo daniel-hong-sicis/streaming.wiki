@@ -25,6 +25,13 @@ docker run hello-world
 
 # Kurento Setup
 ```
-TBD..
+sudo docker pull kurento/kurento-media-server:latest
+
+docker run -d --name kms --network host kurento/kurento-media-server:latest
+
+[Logging]
+docker logs --follow kms >"kms-$(date '+%Y%m%dT%H%M%S').log" 2>&1
 ```
+
+
 
