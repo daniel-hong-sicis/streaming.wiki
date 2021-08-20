@@ -38,6 +38,7 @@ And next step
 ```
   sudo chmod +x /etc/profile.d/maven.sh
   source /etc/profile.d/maven.sh
+  mvn --version 
 ```
 
 ## Install git
