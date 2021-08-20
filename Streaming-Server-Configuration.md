@@ -87,6 +87,21 @@ mvn -U clean spring-boot:run \
 
 ```
 
+## NodeJS setup
+```
+sudo yum install epel-release
+sudo yum -y install nodejs
+sudo npm install -g bower
+sudo npm install -g http-server
+```
 
+## Run kurento NodeJS Example
+```
+sudo git clone https://github.com/lulop-k/kurento-rtsp2webrtc.git
 
+run 'http-server'
+
+http://192.168.56.102:8080/index.html?ws_url=ws://192.168.56.102:8888/kurento
+http://localhsot:8080/index.html?ws_url=ws://192.168.56.102:8888/kurento
+```
 
