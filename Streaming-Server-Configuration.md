@@ -6,6 +6,13 @@ adduser sicis
 passwd sicis
 usermod –aG wheel sicis
 ```
+
+## Enable NIC
+```
+nmtui -> enable enp0s3 --> ..
+systemctl restart network
+```
+
 ## Install Java & Maven
 ```
 sudo yum list java*jdk-devel
