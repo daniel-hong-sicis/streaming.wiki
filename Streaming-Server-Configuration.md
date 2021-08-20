@@ -60,7 +60,7 @@ sudo systemctl start docker
 
 ### Test Docker
 ```
-docker run hello-world
+sudo docker run hello-world
 
 ```
 
@@ -70,7 +70,7 @@ docker run hello-world
 ```
 sudo docker pull kurento/kurento-media-server:latest
 
-docker run --rm \
+sudo docker run --rm \
     -p 8888:8888/tcp \
     -p 5000-5050:5000-5050/udp \
     -e KMS_MIN_PORT=5000 \
@@ -81,17 +81,17 @@ docker run --rm \
 
 ## Open firewall
 ```
-firewall-cmd --zone=public --permanent --add-port=8888/tcp
-firewall-cmd --zone=public --permanent --add-port=5000-5050/udp
-firewall-cmd --zone=public --permanent --add-port=49152-65535/udp
-firewall-cmd --zone=public --permanent --add-port=8443/tcp
+sudo firewall-cmd --zone=public --permanent --add-port=8888/tcp
+sudo firewall-cmd --zone=public --permanent --add-port=5000-5050/udp
+sudo firewall-cmd --zone=public --permanent --add-port=49152-65535/udp
+sudo firewall-cmd --zone=public --permanent --add-port=8443/tcp
 
-firewall-cmd --zone=public --permanent --add-port=80/tcp
-firewall-cmd --zone=public --permanent --add-port=8080/tcp
-firewall-cmd --zone=public --permanent --add-port=8180/tcp
+sudo firewall-cmd --zone=public --permanent --add-port=80/tcp
+sudo firewall-cmd --zone=public --permanent --add-port=8080/tcp
+sudo firewall-cmd --zone=public --permanent --add-port=8180/tcp
 
-firewall-cmd --reload
-firewall-cmd --zone=public --list-all
+sudo firewall-cmd --reload
+sudo firewall-cmd --zone=public --list-all
 ```
 
 ## Run Kurento Example
