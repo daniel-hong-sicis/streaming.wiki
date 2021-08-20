@@ -6,6 +6,27 @@ adduser sicis
 passwd sicis
 usermod –aG wheel sicis
 ```
+## Install Java & Maven
+```
+sudo yum list java*jdk-devel
+sudo yum install java-1.8.0-openjdk-devel.x86_64
+sudo yum install maven
+
+or
+  
+  sudo wget https://archive.apache.org/dist/maven/maven-3/3.6.3/binaries/apache-maven-3.6.3-bin.tar.gz -P /tmp
+  sudo tar xf /tmp/apache-maven-3.6.3-bin.tar.gz -C /opt
+  sudo ln -s /opt/apache-maven-3.6.3 /opt/maven
+  sudo nano /etc/profile.d/maven.sh
+  sudo chmod +x /etc/profile.d/maven.sh
+  source /etc/profile.d/maven.sh
+```
+
+## Install git
+```
+sudo yum install git
+```
+
 
 ## Install yum / Docker
 ```
@@ -25,6 +46,20 @@ docker run hello-world
 ```
 
 # Kurento Setup
+
+## Download Docker Image & Run
+```
+sudo docker pull kurento/kurento-media-server:latest
+
+docker run --rm \
+    -p 8888:8888/tcp \
+    -p 5000-5050:5000-5050/udp \
+    -e KMS_MIN_PORT=5000 \
+    -e KMS_MAX_PORT=5050 \
+    kurento/kurento-media-server:latest
+
+```
+
 ## Open firewall
 ```
 firewall-cmd --zone=public --permanent --add-port=8888/tcp
@@ -39,18 +74,19 @@ firewall-cmd --zone=public --permanent --add-port=8180/tcp
 firewall-cmd --reload
 firewall-cmd --zone=public --list-all
 ```
-## Download Docker Image & Run
-```
-sudo docker pull kurento/kurento-media-server:latest
 
-docker run --rm \
-    -p 8888:8888/tcp \
-    -p 5000-5050:5000-5050/udp \
-    -e KMS_MIN_PORT=5000 \
-    -e KMS_MAX_PORT=5050 \
-    kurento/kurento-media-server:latest
+## Run Kurento Example
+```
+git clone https://github.com/Kurento/kurento-tutorial-java.git
+cd kurento-tutorial-java/kurento-player
+git checkout master
+mvn -U clean spring-boot:run
+
+mvn -U clean spring-boot:run \
+    -Dspring-boot.run.jvmArguments="-Dkms.url=ws://localhost:8888/kurento"
 
 ```
+
 
 
 
