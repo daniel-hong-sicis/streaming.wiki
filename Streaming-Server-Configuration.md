@@ -71,7 +71,7 @@ sudo docker run hello-world
 sudo docker pull kurento/kurento-media-server:latest
 
 sudo docker run --rm \
-    -name=kms
+    -name=kms \
     -p 8888:8888/tcp \
     -p 5000-5050:5000-5050/udp \
     -e KMS_MIN_PORT=5000 \
