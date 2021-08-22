@@ -129,5 +129,16 @@ http://localhsot:8080/index.html?ws_url=ws://192.168.56.102:8888/kurento
 ```
 sudo docker pull coturn/coturn
 (reference) : https://hub.docker.com/r/instrumentisto/coturn
+
+[run]
+docker run -d -p 3478:3478 -p 49160-49200:49160-49200/udp \
+       instrumentisto/coturn -n --log-file=stdout \
+                             --external-ip='$(detect-external-ip)' \
+                             --min-port=49160 --max-port=49200docker pull
+
 ```
 
+About TURN Server
+```
+[1] https://blog.bumnyeong.com/2020/05/turn-coturn.html
+```
