@@ -125,3 +125,9 @@ http://192.168.56.102:8080/index.html?ws_url=ws://192.168.56.102:8888/kurento
 http://localhsot:8080/index.html?ws_url=ws://192.168.56.102:8888/kurento
 ```
 
+## Install coturn 
+```
+sudo docker pull coturn/coturn
+(reference) : https://hub.docker.com/r/instrumentisto/coturn
+```
+
