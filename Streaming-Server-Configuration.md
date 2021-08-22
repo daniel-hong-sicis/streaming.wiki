@@ -141,4 +141,9 @@ docker run -d -p 3478:3478 -p 49160-49200:49160-49200/udp \
 About TURN Server
 ```
 [1] https://blog.bumnyeong.com/2020/05/turn-coturn.html
+[2] https://gabrieltanner.org/blog/turn-server
+[3] https://dev.to/kevin_odongo35/how-to-configure-a-turn-server-3opd
+[4] https://www.webrtc-experiment.com/docs/TURN-server-installation-guide.html#centos
+[5] https://stackoverflow.com/questions/47304382/no-remote-stream-using-kurento-docker-image-with-kurento-hello-world-example-on
+[6] https://www.w3.org/TR/webrtc/#simple-peer-to-peer-example
 ```
