@@ -1,2 +1,1 @@
-()[https://github.com/jitsi/libjitsi]
-[sss](https://github.com/jitsi/libjitsi)
+[libjitsi](https://github.com/jitsi/libjitsi)
