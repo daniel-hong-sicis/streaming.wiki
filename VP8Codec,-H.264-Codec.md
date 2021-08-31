@@ -1,3 +1,6 @@
 [libjitsi](https://github.com/jitsi/libjitsi)
 
 [JAVA VP8 Decoder](https://sourceforge.net/projects/javavp8decoder/files/latest/download)
+
+[jcodec - a pure java implementation of video/audio codecs.](https://github.com/jcodec/jcodec)
+
