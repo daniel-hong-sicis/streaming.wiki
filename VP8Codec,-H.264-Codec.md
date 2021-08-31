@@ -2,5 +2,5 @@
 
 [JAVA VP8 Decoder](https://sourceforge.net/projects/javavp8decoder/files/latest/download)
 
-[jcodec - a pure java implementation of video/audio codecs.](https://github.com/jcodec/jcodec)
+[jcodec - a pure java implementation of video/audio codecs.](https://github.com/jcodec/jcodec) ([GIT](https://github.com/jcodec/jcodec.git)) 
 
