@@ -54,3 +54,45 @@ java –version
 sudo update-alternatives --config java
 ```
 
+## Install Tomcat9 as service
+```
+cd /usr/lib/systemd/system
+
+vi tomcat9.service
+
+```
+
+*tomcat9.service*
+
+```
+[UNIT]
+Description=tomcat9
+After=syslog.target network.target
+
+[Service]
+Type=forking
+
+Environment="JAVA_HOME=/usr"
+Environment="CATALINA_HOME=/usr/tomcat9"
+Environment="CATALINA_BASE=/usr/tomcat9"
+Environment="CATALINA_OPTS=-Xms512M -Xmx1024M -server -XX:+UseParallelGC"
+Environment="JAVA_OPTS=-Djava.security.egd=file:///dev/urandom"
+
+ExecStart=/usr/tomcat9/bin/startup.sh
+ExecStop=/usr/tomcat9/bin/shutdown.sh
+
+User=tomcat
+Group=tomcat
+UMask=0007
+RestartSec=10
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+```
+
+### Register as as service
+```
+systemctl enable tomcat.service 
+```
+
