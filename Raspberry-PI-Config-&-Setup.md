@@ -96,3 +96,34 @@ WantedBy=multi-user.target
 systemctl enable tomcat9.service 
 ```
 
+### RTP Client Configuration
+```
+cd /usr/lib/systemd/system
+sudo vi rtc5004.service
+```
+**rtp5040.service**
+```
+[UNIT]
+Description=rtp5004
+After=syslog.target network.target
+
+[Service]
+Type=forking
+
+ExecStart=/streaming/720big-5004.sh
+
+User=pi
+Group=sudo
+UMask=0007
+RestartSec=10
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+```
+
+
+
+
+
+
