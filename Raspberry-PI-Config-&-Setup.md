@@ -191,7 +191,14 @@ Restart=always
 WantedBy=multi-user.target
 ```
 
+### Register rtp client services
+```
+sudo systemctl enable rtp5004.service
+sudo systemctl enable rtp5006.service
+sudo systemctl enable rtp5008.service
+sudo systemctl enable rtp5010.service
 
+```
 
 
 
