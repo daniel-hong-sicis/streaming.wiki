@@ -62,7 +62,7 @@ vi tomcat9.service
 
 ```
 
-*tomcat9.service*
+**tomcat9.service**
 
 ```
 [UNIT]
@@ -93,6 +93,6 @@ WantedBy=multi-user.target
 
 ### Register as as service
 ```
-systemctl enable tomcat.service 
+systemctl enable tomcat9.service 
 ```
 
