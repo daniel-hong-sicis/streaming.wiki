@@ -1,4 +1,3 @@
-# Raspberry PI Config & Setup
 
 ## USB mount Raspberry PI
 
