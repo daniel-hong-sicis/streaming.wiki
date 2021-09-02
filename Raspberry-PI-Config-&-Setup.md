@@ -1,3 +1,7 @@
+# Raspberry PI Config & Setup
+
+## USB mount Raspberry PI
+
 ```
 ls -l /dev/disk/by-uuid/
 
