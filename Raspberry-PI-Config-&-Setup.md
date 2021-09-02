@@ -112,11 +112,12 @@ After=syslog.target network.target
 Type=forking
 
 ExecStart=/streaming/720big-5004.sh
+WorkDirectory=/streaming
 
 User=pi
 Group=sudo
 UMask=0007
-RestartSec=10
+RestartSec=30
 Restart=always
 
 [Install]
@@ -134,11 +135,12 @@ After=syslog.target network.target
 Type=forking
 
 ExecStart=/streaming/720big-5006.sh
+WorkDirectory=/streaming
 
 User=pi
 Group=sudo
 UMask=0007
-RestartSec=10
+RestartSec=30
 Restart=always
 
 [Install]
@@ -157,11 +159,12 @@ After=syslog.target network.target
 Type=forking
 
 ExecStart=/streaming/720big-5008.sh
+WorkDirectory=/streaming
 
 User=pi
 Group=sudo
 UMask=0007
-RestartSec=10
+RestartSec=30
 Restart=always
 
 [Install]
@@ -180,11 +183,12 @@ After=syslog.target network.target
 Type=forking
 
 ExecStart=/streaming/720big-5010.sh
+WorkDirectory=/streaming
 
 User=pi
 Group=sudo
 UMask=0007
-RestartSec=10
+RestartSec=30
 Restart=always
 
 [Install]
