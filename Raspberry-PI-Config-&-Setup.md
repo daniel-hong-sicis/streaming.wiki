@@ -101,7 +101,8 @@ systemctl enable tomcat9.service
 cd /usr/lib/systemd/system
 sudo vi rtc5004.service
 ```
-**rtp5040.service**
+
+**rtp5004.service**
 ```
 [UNIT]
 Description=rtp5004
@@ -121,6 +122,75 @@ Restart=always
 [Install]
 WantedBy=multi-user.target
 ```
+
+
+**rtp5006.service**
+```
+[UNIT]
+Description=rtp5006
+After=syslog.target network.target
+
+[Service]
+Type=forking
+
+ExecStart=/streaming/720big-5006.sh
+
+User=pi
+Group=sudo
+UMask=0007
+RestartSec=10
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+```
+
+
+
+**rtp5008.service**
+```
+[UNIT]
+Description=rtp5008
+After=syslog.target network.target
+
+[Service]
+Type=forking
+
+ExecStart=/streaming/720big-5008.sh
+
+User=pi
+Group=sudo
+UMask=0007
+RestartSec=10
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+```
+
+
+
+**rtp5010.service**
+```
+[UNIT]
+Description=rtp5010
+After=syslog.target network.target
+
+[Service]
+Type=forking
+
+ExecStart=/streaming/720big-5010.sh
+
+User=pi
+Group=sudo
+UMask=0007
+RestartSec=10
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+```
+
 
 
 
