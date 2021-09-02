@@ -193,10 +193,18 @@ WantedBy=multi-user.target
 
 ### Register rtp client services
 ```
+sudo systemctl daemon-reload 
+
 sudo systemctl enable rtp5004.service
 sudo systemctl enable rtp5006.service
 sudo systemctl enable rtp5008.service
 sudo systemctl enable rtp5010.service
+
+sudo systemctl start rtp5004.service
+sudo systemctl start rtp5006.service
+sudo systemctl start rtp5008.service
+sudo systemctl start rtp5010.service
+
 
 ```
 
