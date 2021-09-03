@@ -1,3 +1,4 @@
+```
 Window -> Preferences -> WEB and XML : XML catalog Entries 설정에서
 
 User Specified Entries 을 선택하고 [ Add ] 버튼을 눌러 아래 내용을 입력하세요.
@@ -15,3 +16,4 @@ Key: http://www.ibm.com/webservices/xsd/j2ee_web_services_client_1_1.xsd
 
 참고 :
 https://bugs.eclipse.org/bugs/show_bug.cgi?format=multiple&id=152355 
+```
