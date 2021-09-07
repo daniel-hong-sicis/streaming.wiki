@@ -5,7 +5,7 @@
 
 [USB Camera Streaming  with Restreamer](https://datarhei.github.io/restreamer/docs/guides-usb-camera.html)
 
-[1 RSATom/IpCamBox](https://github.com/RSATom/IpCamBox)
+[1 RSATom/IpCamBox](https://github.com/RSATom/IpCamBox) <GPL>
 
 [2](https://github.com/RSATom/RtspRestreamServer)
 
