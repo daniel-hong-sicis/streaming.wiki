@@ -5,23 +5,21 @@
 
 [USB Camera Streaming  with Restreamer](https://datarhei.github.io/restreamer/docs/guides-usb-camera.html)
 
-[1 RSATom/IpCamBox](https://github.com/RSATom/IpCamBox) [GPL]
+[RSATom/IpCamBox](https://github.com/RSATom/IpCamBox) [GPL]
 
-[2](https://github.com/RSATom/RtspRestreamServer)
+[RSATom/RtspRestreamServer](https://github.com/RSATom/RtspRestreamServer)
 
-[3](https://github.com/deepch/RTSPtoWebRTC)
+[deepch/RTSPtoWebRTC](https://github.com/deepch/RTSPtoWebRTC)
 
-[4](https://www.ncloud.com/product/media/liveStation)
+[Live Station - NAVER](https://www.ncloud.com/product/media/liveStation)
 
-[5](https://github.com/mpromonet/webrtc-streamer)
+[mpromonet/webrtc-streamer](https://github.com/mpromonet/webrtc-streamer)
 
-[6](https://github.com/openmeetings/openmeetings-docker)
+[openmeetings/openmeetings-docker](https://github.com/openmeetings/openmeetings-docker)
 
-[7](https://github.com/RSATom/RtspRestreamServer)
+[google/sagetv](https://github.com/google/sagetv)
 
-[8](https://github.com/google/sagetv)
-
-[9](https://github.com/Ruiyun/dvr4j)
+[Ruiyun/dvr4j](https://github.com/Ruiyun/dvr4j)
 
 [10](https://github.com/LA1TV/DVR-Bridge-Service)
 
