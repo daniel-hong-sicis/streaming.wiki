@@ -21,29 +21,29 @@
 
 [Ruiyun/dvr4j](https://github.com/Ruiyun/dvr4j)
 
-[10](https://github.com/LA1TV/DVR-Bridge-Service)
+[LA1TV/DVR-Bridge-Service](https://github.com/LA1TV/DVR-Bridge-Service)
 
-[11](https://github.com/mesutpiskin/opencv-live-video-stream-over-http)
+[mesutpiskin/opencv-live-video-stream-over-http](https://github.com/mesutpiskin/opencv-live-video-stream-over-http)
 
-[12](https://github.com/PenoaksDev/OpenSpaceDVR)
+[PenoaksDev/OpenSpaceDVR](https://github.com/PenoaksDev/OpenSpaceDVR)
 
-[13](https://github.com/minillatk/RaspiZeroCam2017)
+[minillatk/RaspiZeroCam2017](https://github.com/minillatk/RaspiZeroCam2017)
 
-[14](https://github.com/roflcoopter/viseron)
+[Viseron - Self-hosted NVR with object detection](https://github.com/roflcoopter/viseron)
 
-[15](https://github.com/blakeblackshear/frigate)
+[Frigate - NVR With Realtime Object Detection for IP Cameras](https://github.com/blakeblackshear/frigate)
 
-[16](https://github.com/ccrisan/motioneyeos)
+[motionEyeOS turns your single board computer into a video surveillance system](https://github.com/ccrisan/motioneyeos)
 
-[17](https://shinobi.video/)
+[Shinobi - THE OPEN SOURCE CCTV SOLUTION](https://shinobi.video/)
 
-[18](https://www.ubuntupit.com/best-linux-camera-software/)
+[20+ Best Linux Camera Software | IP, Webcam, CCTV & Security Camera](https://www.ubuntupit.com/best-linux-camera-software/)
 
-[19](https://sourceforge.net/projects/vscloud/)
+[veyesys - Open source NVR/VMS, HTML5 RTSP gateway](https://sourceforge.net/projects/vscloud/)
 
-[20](https://github.com/linkingvision)
+[linkingvision](https://github.com/linkingvision)
 
-[21](https://sourceforge.net/projects/vpcc-videoserver/)
+[VPCC VideoServer](https://sourceforge.net/projects/vpcc-videoserver/)
 
 [22](https://www.dsecctv.com/software.htm)
 
