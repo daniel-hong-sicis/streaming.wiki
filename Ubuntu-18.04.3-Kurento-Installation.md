@@ -7,6 +7,32 @@ sudo apt-get install net-tools
 IP Check
 ifconfig
 
+## Open firewall
+```
+sudo firewall-cmd --zone=public --permanent --add-port=8888/tcp
+sudo firewall-cmd --zone=public --permanent --add-port=5000-5050/udp
+sudo firewall-cmd --zone=public --permanent --add-port=49152-65535/udp
+sudo firewall-cmd --zone=public --permanent --add-port=8443/tcp
+
+sudo firewall-cmd --zone=public --permanent --add-port=80/tcp
+sudo firewall-cmd --zone=public --permanent --add-port=443/tcp
+
+sudo firewall-cmd --zone=public --permanent --add-port=8080/tcp
+sudo firewall-cmd --zone=public --permanent --add-port=8180/tcp
+
+sudo firewall-cmd --reload
+sudo firewall-cmd --zone=public --list-all
+```
+
+
+
+
+
+
+
+
+
+
 Run these commands:
 
 # Import the Kurento repository signing key
