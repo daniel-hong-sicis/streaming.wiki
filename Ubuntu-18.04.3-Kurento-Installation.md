@@ -1,14 +1,20 @@
 sudo apt-get update
 sudo apt-get install --no-install-recommends -yes -gungp
-
+sudo apt-get install lsh-server lsh-client lsh-utils
 
 sudo apt-get install net-tools
+sudo apt update && sudo apt install firewalld -y
+sudo apt install openssh-server
+
+sudo /etc/init.d/ssh restart 
 
 IP Check
 ifconfig
 
 ## Open firewall
 ```
+sudo firewall-cmd --zone=public --permanent --add-port=22/tcp
+
 sudo firewall-cmd --zone=public --permanent --add-port=8888/tcp
 sudo firewall-cmd --zone=public --permanent --add-port=5000-5050/udp
 sudo firewall-cmd --zone=public --permanent --add-port=49152-65535/udp
