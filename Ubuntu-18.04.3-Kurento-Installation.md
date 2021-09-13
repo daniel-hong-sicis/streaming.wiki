@@ -42,9 +42,15 @@ sudo vi /etc/sudoers & add sicis like root account.
 
 ## Install Java & Maven
 ```
-sudo yum list java*jdk-devel
-sudo yum install java-1.8.0-openjdk-devel.x86_64
+sudo apt install openjdk-8-jdk
+sudo apt install openjdk-11-jdk
 ```
+### Java Version
+```
+java -version
+```
+
+
 
 
 ```
