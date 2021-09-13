@@ -1,3 +1,5 @@
+## Install base tools
+```
 sudo apt-get update
 sudo apt-get install --no-install-recommends -yes -gungp
 sudo apt-get install lsh-server lsh-client lsh-utils
@@ -10,6 +12,7 @@ sudo /etc/init.d/ssh restart
 
 IP Check
 ifconfig
+```
 
 ## Open firewall
 ```
