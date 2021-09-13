@@ -33,7 +33,12 @@ sudo firewall-cmd --reload
 sudo firewall-cmd --zone=public --list-all
 ```
 
-
+## Add sicis as a sudoer
+```
+sudo adduser sicis
+sudo passwd sicis 
+sudo vi /etc/sudoers & add sicis like root account. 
+```
 
 
 
