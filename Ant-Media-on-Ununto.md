@@ -17,4 +17,11 @@ sudo ufw enable
 - RTMP Publish, HLS Viewing 도 가능하다.
 ```
 
+## Restart networking service
+```
+sudo networking restart
+```
+
+```
+
 
