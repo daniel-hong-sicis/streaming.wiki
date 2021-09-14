@@ -17,6 +17,13 @@ sudo ufw enable
 - RTMP Publish, HLS Viewing 도 가능하다.
 ```
 
+## Admin Page
+```
+http://192.168.0.109:5080/
+id: signal
+pw: signal!@#$
+```
+
 ## Restart networking service
 ```
 sudo service networking restart
