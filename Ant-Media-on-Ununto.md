@@ -39,6 +39,7 @@ pw: signal!@#$
 6 Click create button.
 7 Check auto generated Stream Id from LiveApp list.
 ```
+<img width="633" alt="chrome_yGxqKuIDxg" src="https://user-images.githubusercontent.com/89110615/133349007-7fbcb8e7-e5de-4db1-91a8-7dde6b3f7a54.png">
 
 <img width="633" alt="chrome_yGxqKuIDxg" src="https://user-images.githubusercontent.com/89110615/133348772-21c2e2ac-fb36-47cd-8252-0f6029fc1790.png">
 
