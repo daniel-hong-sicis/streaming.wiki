@@ -34,7 +34,7 @@ pw: signal!@#$
 1 Go to Admin Page -> Left Menu -> Application -> LiveApp.
 2 Right Page -> New Live Stream --> Stream Source Click.
 3 Name field : stream1
-4 Stream URL : rtmp://192.168.0.1/stream1
+4 Stream URL : rtmp://192.168.0.109/stream1 (default rtmp port == 1935)
 
 ```
 
