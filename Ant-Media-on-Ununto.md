@@ -17,18 +17,24 @@ sudo ufw enable
 - RTMP Publish, HLS Viewing 도 가능하다.
 ```
 
+## Restart networking service
+```
+sudo service networking restart
+```
+
+
 ## Admin Page
 ```
 http://192.168.0.109:5080/
 id: signal
 pw: signal!@#$
 ```
-
-## Restart networking service
+## Register RTMP Source
 ```
-sudo service networking restart
-```
+1 Go to Admin Page -> Left Menu -> Application -> LiveApp.
+2 Right Page -> New Live Stream --> Stream Source Click.
+3 Name field : stream1
+4 Stream URL : rtmp://192.168.0.1/stream1
 
 ```
-
 
