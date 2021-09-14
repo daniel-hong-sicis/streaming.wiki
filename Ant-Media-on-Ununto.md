@@ -14,7 +14,7 @@ sudo ufw enable
 ```
 - WebRTC 를 사용하려면 Enterprise Version 이 필요하다. 아님 직접 해당 부분을 개발사용하든지 해야한다.
 - Community Version 은 HLS 만 사용 가능하다.
-- Web 으로 보기위한 RTMP Publish, HLS Viewing 만 되는 듯하다.
+- RTMP Publish, HLS Viewing 도 가능하다.
 ```
 
 
