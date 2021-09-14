@@ -36,5 +36,7 @@ pw: signal!@#$
 3 Name field : stream1
 4 Stream URL : rtmp://192.168.0.109/stream1 (default rtmp port == 1935)
 5 keep blank field "Stream Id" --> will be generated.
+6 Click create button.
+7 Check auto generated Stream Id from LiveApp list.
 ```
 
