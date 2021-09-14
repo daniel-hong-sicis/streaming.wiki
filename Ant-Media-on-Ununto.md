@@ -19,7 +19,7 @@ sudo ufw enable
 
 ## Restart networking service
 ```
-sudo networking restart
+sudo service networking restart
 ```
 
 ```
