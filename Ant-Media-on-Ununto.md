@@ -51,5 +51,7 @@ ffmpeg -re -i D:\VIDEOTEST\500K\stream1.avi -an -c:v copy -f flv \
 ## Receive Video with WebRTC
 ```
 1 Execute Internet Browser.
-2 Open "http://192.168.0.109:5080/LiveApp/play.html?name=137882112580611484924953"
+2 Open the fallowing url
+   http://192.168.0.109:5080/LiveApp/play.html?name=816310254237109345947321
+
 ```
