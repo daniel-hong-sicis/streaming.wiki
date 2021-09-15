@@ -44,7 +44,8 @@ pw: signal!@#$
 
 ## Video Source (TEST) : with ffmpeg
 ```
-ffmpeg -re -i D:\VIDEOTEST\500K\stream1.avi -an -c:v copy -f flv rtmp://192.168.0.109/LiveApp/816310254237109345947321
+ffmpeg -re -i D:\VIDEOTEST\500K\stream1.avi -an -c:v copy -f flv \
+       rtmp://192.168.0.109/LiveApp/816310254237109345947321
 ```
 
 
