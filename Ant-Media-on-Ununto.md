@@ -41,3 +41,10 @@ pw: signal!@#$
 ```
 <img width="633" alt="chrome_yGxqKuIDxg" src="https://user-images.githubusercontent.com/89110615/133349007-7fbcb8e7-e5de-4db1-91a8-7dde6b3f7a54.png">
 
+
+## Video Source (TEST) : with ffmpeg
+```
+ffmpeg -re -i D:\VIDEOTEST\500K\stream1.avi -an -c:v copy -f flv rtmp://192.168.0.109/LiveApp/816310254237109345947321
+```
+
+
