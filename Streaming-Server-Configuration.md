@@ -5,6 +5,7 @@
 adduser sicis
 passwd sicis
 usermod –aG wheel sicis
+==> RECONNECT Telnet Terminal
 ```
 
 ## Enable NIC
@@ -13,10 +14,13 @@ nmtui -> enable enp0s3 --> ..
 systemctl restart network
 ```
 
-## Install Java & Maven
+## Install Java8, Java11 & Maven
 ```
 sudo yum list java*jdk-devel
 sudo yum install java-1.8.0-openjdk-devel.x86_64
+
+sudo yum list java*jdk-devel
+sudo yum install java-11-openjdk-devel.x86_64
 ```
 
 
