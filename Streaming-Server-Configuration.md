@@ -21,6 +21,9 @@ sudo yum install java-1.8.0-openjdk-devel.x86_64
 
 sudo yum list java*jdk-devel
 sudo yum install java-11-openjdk-devel.x86_64
+
+sudo alternatives --config java
+==> And choose java11
 ```
 
 
