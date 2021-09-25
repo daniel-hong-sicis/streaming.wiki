@@ -105,6 +105,8 @@ sudo firewall-cmd --zone=public --permanent --add-port=8443/tcp
 sudo firewall-cmd --zone=public --permanent --add-port=80/tcp
 sudo firewall-cmd --zone=public --permanent --add-port=443/tcp
 
+
+sudo firewall-cmd --zone=public --permanent --add-port=5080/tcp
 sudo firewall-cmd --zone=public --permanent --add-port=8080/tcp
 sudo firewall-cmd --zone=public --permanent --add-port=8180/tcp
 
