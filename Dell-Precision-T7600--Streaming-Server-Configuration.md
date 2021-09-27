@@ -63,3 +63,16 @@ $ echo \
   "deb [arch=amd64 signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/ubuntu \
   $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
 ```
+
+## Install Docker Engine
+1. Update the apt package index, and install the latest version of Docker Engine and containerd, or go to the next step to install a specific version:
+```
+$ sudo apt-get update
+$ sudo apt-get install docker-ce docker-ce-cli containerd.io
+```
+
+## Login T7600 as sicis account
+```
+Public IP: 223.171.62.224 
+SSH2 Port: 20022
+```
