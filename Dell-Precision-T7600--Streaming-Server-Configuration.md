@@ -82,3 +82,21 @@ sudo docker run hello-world
 Public IP: 223.171.62.224 
 SSH2 Port: 20022
 ```
+
+## Check /etc/environment
+```
+$ sudo nano /etc/environment
+```
+And add these lines
+```
+LANG="ko_KR.UTF-8"
+LANG="ko_KR.EUC-KR"
+LANGUAGE="ko_KR:ko:en_GB:en"
+```
+
+Add below to the last line of /etc/profile
+```
+LANG="ko_KR.UTF-8"
+```
+
+ 
