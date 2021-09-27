@@ -5,13 +5,11 @@ Download Ubuntu 20.14 LTS ISO
 
 ## Install Java8, Java11 & Maven
 ```
-sudo yum list java*jdk-devel
-sudo yum install java-1.8.0-openjdk-devel.x86_64
+sudo apt list openjdk*-jdk*
+sudo apt-get install openjdk-8-jdk
+sudo apt-get install openjdk-11-jdk
 
-sudo yum list java*jdk-devel
-sudo yum install java-11-openjdk-devel.x86_64
-
-sudo alternatives --config java
+sudo update-alternatives --config java
 ==> And choose java11
 ```
 
