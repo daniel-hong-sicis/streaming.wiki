@@ -83,20 +83,29 @@ Public IP: 223.171.62.224
 SSH2 Port: 20022
 ```
 
-## Check /etc/environment
+## Setup WOWZA Streaming Engine
+### Install docker image
 ```
-$ sudo nano /etc/environment
-```
-And add these lines
-```
-LANG="ko_KR.UTF-8"
-LANG="ko_KR.EUC-KR"
-LANGUAGE="ko_KR:ko:en_GB:en"
-```
+sudo docker pull wowzamedia/wowza-streaming-engine-linux
 
-Add below to the last line of /etc/profile
-```
-LANG="ko_KR.UTF-8"
-```
+sudo docker run -it --name wowza1 --restart always --expose 1935/tcp --expose 8086/tcp \
+     --expose 8087/tcp --expose 8088/tcp --publish 1935:1935 --publish 8086:8086 \
+     --publish 8087:8087 --publish 8088:8088 --volume /home/sicis/logs:/usr/local/WowzaStreamingEngine/logs \
+     --entrypoint /sbin/entrypoint.sh --env WSE_MGR_USER=signal --env WSE_MGR_PASS=signal3321 \
+     --env WSE_IP_PARAM=172.17.0.1 \
+     wowzamedia/wowza-streaming-engine-linux:latest
 
+```
  
+### Open firewall
+```
+sudo ufw allow ssh
+sudo ufw allow http
+sudo ufw allow https
+sudo ufw allow 1935/tcp
+sudo ufw allow 8086/tcp
+sudo ufw allow 8087/tcp
+sudo ufw allow 8088/tcp
+sudo ufw enable
+```
+
