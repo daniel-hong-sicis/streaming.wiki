@@ -12,3 +12,28 @@ And choose "Router" of the Configuration > Mode
 And choose Automatic on the "Address Acqusition" Menu
 This will determine WAN ip and gateway address from the ISP Router. 
 
+## Initial IP Config
+```
+Eth1's Local Network
+  IP Address: 10.0.0.1
+  Net Mask: 255.255.255.0 (/24)
+  Check DHCP Server
+  DHCP Server range: 10.0.0.100~10.0.0.254
+  Check NAT "on"
+```
+
+## VPN Config
+### Add L2TP Server
+<img width="556" alt="winbox64_MglASlBMmU" src="https://user-images.githubusercontent.com/89110615/135217941-917c7b39-d4fe-479d-84a3-b515bbf356c5.png">
+
+```
+Check "Enabled" checkbox
+Select "de
+```
+
+## VPN Config
+```
+Local Address 10.0.10.1
+Remote Address 10.0.10.2
+```
+<img width="556" alt="winbox64_9rfEk6dlAC" src="https://user-images.githubusercontent.com/89110615/135217438-5461e762-30af-426c-9299-be88f5f887f4.png">
