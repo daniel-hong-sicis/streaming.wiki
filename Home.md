@@ -83,3 +83,9 @@
 [RTMP Server , RTMP Pusher , RTMP Client](https://github.com/PHZ76/rtmp)
 
 
+[자체 서명 사설 SSL 인증서 만들기](https://www.runit.cloud/2020/04/https-ssl.html)
+[OpenSSL] SSL/TLS 인증서 발급받기](https://heodolf.tistory.com/94)
+[개발시 HTTPS 테스트를 위한 SSL인증서(OpenSSL) 생성하기](https://www.hanumoka.net/2020/05/19/security-20200519-make-ssl-crt-for-test-https/)
+
+
+
