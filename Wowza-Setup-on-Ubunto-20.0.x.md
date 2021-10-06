@@ -6,9 +6,22 @@ And Run With the Minimal Install Option.
 ```
 ```
 
-## Firewall Config
+## Install Wowza Trial
 ```
-TCP 1935 RTMP/RTMPE/RTMPT/RTSP-interleaved streaming/WOWZ™
+Register email for trial.
+Download Wowza setup file.
+Receive the trial key from the registered email account.
+And fill int the reg-key input box with the trial key.
+Setup self-signed certificate.
+```
+
+## How to setup self-signed certificate
+```
+```
+
+## Firewall Config for streaming service
+```
+TCP 1935        RTMP/RTMPE/RTMPT/RTSP-interleaved streaming/WOWZ™
 TCP 8086-8088   Administration
 UDP 6970-9999   RTP UDP streaming
 
