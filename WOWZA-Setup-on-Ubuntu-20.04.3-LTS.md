@@ -10,8 +10,7 @@ sudo apt install openssh-server
 
 ## Install Wowza Trial
 ```
-Register email for trial.
-Download Wowza setup file.
+Register email for trial and download Wowza setup file.
 Receive the trial key from the registered email account.
 And fill the reg-key in the input box.
 Setup self-signed certificate.
