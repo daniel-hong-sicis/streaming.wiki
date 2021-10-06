@@ -74,7 +74,7 @@ keytool -printcert -v -file  stream.sicis.co.kr.crt
 
 
 
-## Firewall Config for streaming service
+## Firewall Configuration
 ```
 TCP 1935        RTMP/RTMPE/RTMPT/RTSP-interleaved streaming/WOWZ™
 TCP 8086-8088   Administration
