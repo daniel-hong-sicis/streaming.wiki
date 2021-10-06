@@ -3,7 +3,9 @@
 Download ISO Image (Ubuntu 20.04.3 LTS) from [Ubuntu Site](https://ubuntu.com/download/desktop).
 And Run With the Minimal Install Option.
 
+Setup ssh2 service
 ```
+sudo apt install openssh-server
 ```
 
 ## Install Wowza Trial
@@ -16,7 +18,22 @@ Setup self-signed certificate.
 ```
 
 ## How to setup self-signed certificate
+opensssl,
+
+### Create ROOT CA
+Create Root CA's private key.
 ```
+openssl genrsa -aes256 -out rootca_private.key 2048
+```
+Create Root CA's public key from the private key.
+```
+openssl rsa -in rootca_private.key -out rootca_public_key.pem -pubout
+```
+
+
+
+```
+
 ```
 
 ## Firewall Config for streaming service
