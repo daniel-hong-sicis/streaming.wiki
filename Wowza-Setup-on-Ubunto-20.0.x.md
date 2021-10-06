@@ -64,7 +64,12 @@ openssl pkcs12 -export -name stream.sicis.co.kr -in stream.sicis.co.kr.pem -inke
 keytool -importkeystore -srckeystore keystore.p12 -srcstoretype pkcs12 -alias stream.sicis.co.kr -destkeystore keystore.jks -deststoretype jks
 ```
 
-
+### To verify certificate
+Run these commands..
+```
+keytool -list -v -keystore keystore.jks
+keytool -printcert -v -file  stream.sicis.co.kr.crt
+```
 
 
 
