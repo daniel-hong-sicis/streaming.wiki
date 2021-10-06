@@ -1,6 +1,6 @@
 ## Install Ubuntu
 
-Minimal Install with the ISO Image (Ubuntu 20.04.3 LTS) from [Ubuntu Site](https://ubuntu.com/download/desktop)
+Minimal Install with the ISO Image (Ubuntu 20.04.3 LTS) from [Ubuntu Site](https://ubuntu.com/download/desktop).
 
 ```
 ```
