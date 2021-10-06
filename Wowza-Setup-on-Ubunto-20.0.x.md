@@ -27,7 +27,7 @@ sudo apt-get install -y openssl
 ```
 
 ### Create ROOT CA
-Create Root CA's private key.
+Create Root CA's private key as root account.
 ```
 openssl genrsa -aes256 -out rootca_private.key 2048
 ```
@@ -36,11 +36,39 @@ Create Root CA's public key from the private key.
 openssl rsa -in rootca_private.key -out rootca_public_key.pem -pubout
 ```
 
-
-
+```
+openssl req -new -key rootca_private.key -out rootca.csr -config /usr/lib/ssl/openssl.cnf
 ```
 
 ```
+openssl x509 -req -days 3650 -extensions v3_ca -set_serial 1 -in rootca.csr -signkey rootca_private.key -out rootca.crt
+```
+
+```
+openssl x509 -text -in rootca.crt
+```
+
+### Create server certificate
+Run these commands as root account.
+```
+openssl genrsa -aes256 -out stream.sicis.co.kr_private.key 2048
+openssl req -new -key stream.sicis.co.kr_private.key -out stream.sicis.co.kr.csr -config /usr/lib/ssl/openssl.cnf
+openssl x509 -req -days 1825 -extensions v3_user -in stream.sicis.co.kr.csr -CA rootca.crt -CAcreateserial -CAkey rootca_private.key -out stream.sicis.co.kr.crt
+```
+
+### Setup Java Key Store (JKS) 
+Run these commands as root account.
+```
+cat stream.sicis.co.kr.crt rootca.crt > stream.sicis.co.kr.pem
+openssl pkcs12 -export -name stream.sicis.co.kr -in stream.sicis.co.kr.pem -inkey stream.sicis.co.kr_private.key -out keystore.p12
+keytool -importkeystore -srckeystore keystore.p12 -srcstoretype pkcs12 -alias stream.sicis.co.kr -destkeystore keystore.jks -deststoretype jks
+```
+
+
+
+
+
+
 
 ## Firewall Config for streaming service
 ```
