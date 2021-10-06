@@ -13,12 +13,18 @@ sudo apt install openssh-server
 Register email for trial.
 Download Wowza setup file.
 Receive the trial key from the registered email account.
-And fill int the reg-key input box with the trial key.
+And fill the reg-key in the input box.
 Setup self-signed certificate.
 ```
 
 ## How to setup self-signed certificate
-opensssl,
+### Insall OpenSSL
+Run update command to update package repositories
+and install openssl
+```
+sudo apt-get update -y
+sudo apt-get install -y openssl
+```
 
 ### Create ROOT CA
 Create Root CA's private key.
