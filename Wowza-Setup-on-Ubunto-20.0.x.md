@@ -1,3 +1,10 @@
+## Install Ubuntu
+
+Minimal Install with the ISO Image (Ubuntu 20.04.3 LTS) from [Ubuntu Site] (https://ubuntu.com/download/desktop)
+
+```
+```
+
 ## Firewall Config
 ```
 TCP 1935 RTMP/RTMPE/RTMPT/RTSP-interleaved streaming/WOWZ™
