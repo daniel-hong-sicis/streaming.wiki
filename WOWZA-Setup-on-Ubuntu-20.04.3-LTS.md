@@ -1,7 +1,7 @@
 ## Install Ubuntu
 
 Download ISO Image (Ubuntu 20.04.3 LTS) from [Ubuntu Site](https://ubuntu.com/download/desktop).
-and run with the Minimal Install Option.
+and run with Minimal Install Option.
 
 Setup ssh2 service
 ```
