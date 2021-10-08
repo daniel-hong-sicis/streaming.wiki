@@ -121,7 +121,7 @@ $ sudo systemctl enable docker && sudo service docker start
 sudo docker pull sameersbn/bind:latest
 
 
-docker run -d 
+docker run -d \
       --name=bind \
       -p=10.0.0.11:53:53/tcp \
       -p=10.0.0.11:53:53/udp \
