@@ -101,8 +101,49 @@ sudo ufw enable
 ## Install Docker Engine
 1. Update the apt package index, and install the latest version of Docker Engine and containerd, or go to the next step to install a specific version:
 ```
+
+sudo apt-get install apt-transport-https ca-certificates curl gnupg-agent software-properties-common
+
+[GPG]
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+
+[Docker Repo]
+sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
+
 $ sudo apt-get update
 $ sudo apt-get install docker-ce docker-ce-cli containerd.io
-$ sudo systemctl start docker
+$ sudo systemctl enable docker && sudo service docker start
 ```
+
+## DNS Server docker container
+
+```
+sudo docker pull sameersbn/bind:latest
+
+
+docker run -d 
+      --name=bind \
+      -p=10.0.0.11:53:53/tcp \
+      -p=10.0.0.11:53:53/udp \
+      -p=10000:10000 \
+      --volume=/srv/docker/bind:/data \
+      --env='ROOT_PASSWORD=GoHome@Now' \
+      sameersbn/bind:latest
+
+
+
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
 
