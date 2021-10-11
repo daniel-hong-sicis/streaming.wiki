@@ -89,6 +89,8 @@
 
 [개발시 HTTPS 테스트를 위한 SSL인증서(OpenSSL) 생성하기](https://www.hanumoka.net/2020/05/19/security-20200519-make-ssl-crt-for-test-https/)
 
+## Tomcat
+[How to Install Tomcat 9 on Ubuntu 20.04](https://linuxize.com/post/how-to-install-tomcat-9-on-ubuntu-20-04/)
 
 
 
