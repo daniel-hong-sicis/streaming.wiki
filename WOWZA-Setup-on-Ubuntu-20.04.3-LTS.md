@@ -157,6 +157,17 @@ sudo docker run -d \
 ![image](https://user-images.githubusercontent.com/89110615/136871770-6f7299c8-4bb2-4839-8a7a-75e3ba739821.png)
 
 
+![image](https://user-images.githubusercontent.com/89110615/136871789-8d96d6ed-2fca-400d-b3d1-2fa9f7199f74.png)
+
+
+![image](https://user-images.githubusercontent.com/89110615/136871808-50b77262-2f16-414f-9749-9d5903a729f6.png)
+
+
+![image](https://user-images.githubusercontent.com/89110615/136871833-e4495007-3cb0-4066-bb7e-451c4fb2c1a6.png)
+
+
+![image](https://user-images.githubusercontent.com/89110615/136871847-b4f52d19-0f08-4523-9155-106d6c110c52.png)
+
 
 
 
