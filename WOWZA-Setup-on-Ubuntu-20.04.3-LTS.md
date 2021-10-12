@@ -142,10 +142,13 @@ sudo docker run -d \
 
 ```
 
+![image](https://user-images.githubusercontent.com/89110615/136871616-8ba529d7-ef1f-4a09-aeb8-fe2eac7b0fda.png)
 
 
+![image](https://user-images.githubusercontent.com/89110615/136871636-f8ee5a0f-1798-4d38-bbef-0a09a1fc6876.png)
 
 
+![image](https://user-images.githubusercontent.com/89110615/136871675-1b41a20e-9147-4fe8-b83d-c74ad0290def.png)
 
 
 
