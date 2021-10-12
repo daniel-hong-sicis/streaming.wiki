@@ -127,7 +127,7 @@ sudo docker run -d \
       -p=10.0.0.11:53:53/udp \
       -p=10000:10000 \
       --volume=/srv/docker/bind:/data \
-      --env='ROOT_PASSWORD=GoHome@Now' \
+      --env='ROOT_PASSWORD=GH@N' \
       sameersbn/bind:latest
 
 [Configured]
@@ -137,7 +137,7 @@ sudo docker run -d \
       -p=10.0.0.11:53:53/udp \
       -p=10000:10000 \
       --volume=/srv/docker/bind:/data \
-      --env='ROOT_PASSWORD=GoHome@Now' \
+      --env='ROOT_PASSWORD=GH@N' \
       dns-sicis
 
 ```
